@@ -1,0 +1,12 @@
+M48
+; Precision Spiral PCB Designer
+; #@! TF.FileFunction,Plated,1,2,PTH
+METRIC
+T1C0.800
+%
+G90
+G05
+T1
+X2.5112Y0.2386
+X45.4998Y0.5026
+M30

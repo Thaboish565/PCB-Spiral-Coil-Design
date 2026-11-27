@@ -1,0 +1,13 @@
+%TF.GenerationSoftware,SpiralPCB,PrecisionSpiralDesigner,2.0*%
+%TF.CreationDate,2026-11-26T13:55:06*%
+%TF.FileFunction,Soldermask,Top*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,1.7000*%
+D10*
+X2511205Y238565D03*
+D10*
+X45499847Y502615D03*
+M02*
