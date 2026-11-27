@@ -1,6 +1,6 @@
 # PCB Spiral Coil Design
 
-A browser-based tool for designing **multilayer spiral PCB coils** and estimating their electrical properties. Enter the coil geometry and get the inductance, resistance and Q factor right away. It's useful for planar inductors, wireless power transfer coils and RFID/NFC antennas.
+A tool for designing **multilayer spiral PCB coils** and estimating their electrical properties. Enter the coil geometry and get the inductance, resistance and Q factor right away. It's useful for planar inductors, wireless power transfer coils and RFID/NFC antennas.
 
 <img width="749" height="476" alt="Screenshot 2026-11-27 084544" src="https://github.com/user-attachments/assets/227d68ae-f837-41c2-aaeb-9443273783a5" />
 
@@ -20,7 +20,7 @@ A browser-based tool for designing **multilayer spiral PCB coils** and estimatin
    git clone https://github.com/Thaboish565/PCB-Spiral-Coil-Design.git
    ```
 2. Open the project folder.
-3. Open `index.html` in your web browser (Chrome, Edge or Firefox).
+3. Open `main.py` in IDE.
 
 ## How to Use
 
